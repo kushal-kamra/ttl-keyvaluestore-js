@@ -1,4 +1,3 @@
-/*
 Requirements:
     1. set(key, value, ttl) stores a key-value pair.
     2. TTL is specified in milliseconds.
@@ -23,4 +22,3 @@ Invariants
     5. TTL is always a positive integer.
     6. Keys are strings.
     7. Time is obtained using Date.now().
-*/
